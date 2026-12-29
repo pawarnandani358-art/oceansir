@@ -1,0 +1,8 @@
+OCEANS OF PROFIT LOGO
+
+The supplied logo has been added here:
+images/logo.png
+
+The landing page is configured to load images/logo.png.
+The logo display has been adjusted to show the full horizontal wordmark
+instead of cropping it into a circle.
